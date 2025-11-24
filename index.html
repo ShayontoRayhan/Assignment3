@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shayonto Rayhan - MERN Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Shayonto Rayhan</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#cv" class="nav-link">CV</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <!-- Search (site-wide) -->
+            <form class="search-form" id="searchForm" role="search" aria-label="Search the portfolio">
+                <input id="searchInput" type="search" placeholder="Search portfolio..." aria-label="Search input">
+                <button id="searchBtn" type="submit" aria-label="Search"><i class="fas fa-search"></i></button>
+                <div class="search-results" id="searchResults" aria-live="polite"></div>
+            </form>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Shayonto Rayhan</span></h1>
+                <p class="hero-subtitle">CSE Graduate</p>
+                <p class="hero-description">
+                    Passionate about building innovative web solutions with modern technologies. 
+                    Computer Science graduate with expertise in web development, machine learning, and problem-solving.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View My Work</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="avatar-placeholder">
+                    <img src="profile.jpg" alt="Shayonto Rayhan" class="profile-img">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a Computer Science and Engineering graduate from BRAC University with a strong passion for 
+                        creating beautiful and functional web applications. With expertise in the MERN stack, I combine 
+                        technical knowledge with creative problem-solving.
+                    </p>
+                    <p>
+                        My journey in tech has been marked by continuous learning and practical application. From leading 
+                        the BRAC Robotics Club to developing real-world projects, I've developed strong leadership, 
+                        organizational, and technical skills.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>3.82</h3>
+                            <p>CGPA</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3</h3>
+                            <p>VC's List</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3</h3>
+                            <p>Dean's List</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Web Development</h3>
+                        <p>Full-stack development with modern frameworks</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-brain"></i>
+                        <h3>Machine Learning</h3>
+                        <p>ML models and data analysis expertise</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3>Project Management</h3>
+                        <p>Proven track record in leading projects</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Team Leadership</h3>
+                        <p>Experience managing teams and events</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Download Section -->
+    <section id="cv" class="cv-section">
+        <div class="container">
+            <div class="cv-content">
+                <div class="cv-text">
+                    <h2>Download My CV</h2>
+                    <p>
+                        Get a complete overview of my professional experience, education, and skills. 
+                        Download my CV to learn more about my background and qualifications.
+                    </p>
+                    <div class="cv-features">
+                        <div class="cv-feature">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Education & Certifications</span>
+                        </div>
+                        <div class="cv-feature">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Work Experience</span>
+                        </div>
+                        <div class="cv-feature">
+                            <i class="fas fa-code"></i>
+                            <span>Technical Skills</span>
+                        </div>
+                        <div class="cv-feature">
+                            <i class="fas fa-star"></i>
+                            <span>Achievements</span>
+                        </div>
+                    </div>
+                    <a href="CV_ShayontoRayhan.pdf" download class="btn btn-primary cv-download-btn">
+                        <i class="fas fa-download"></i> Download CV (PDF)
+                    </a>
+                </div>
+                <div class="cv-visual">
+                    <div class="cv-card">
+                        <div class="cv-card-header">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div class="cv-card-body">
+                            <p><strong>CV_ShayontoRayhan.pdf</strong></p>
+                            <p class="file-size">Comprehensive Resume</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">C/C++</span>
+                        <span class="skill-badge">Assembly</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">Responsive Design</span>
+                        <span class="skill-badge">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">Express.js</span>
+                        <span class="skill-badge">MongoDB</span>
+                        <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">REST API</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Libraries</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">Git/GitHub</span>
+                        <span class="skill-badge">OpenCV</span>
+                        <span class="skill-badge">PyTorch</span>
+                        <span class="skill-badge">Scikit-learn</span>
+                        <span class="skill-badge">Pandas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Build responsive, modern websites using MERN stack and latest technologies</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Create beautiful and intuitive user interfaces with excellent user experience</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database Design</h3>
+                    <p>Design and implement efficient database solutions for scalable applications</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>API Development</h3>
+                    <p>Develop robust REST APIs and backend solutions for modern applications</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Analysis</h3>
+                    <p>Leverage machine learning and data science for actionable insights</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Computer Vision</h3>
+                    <p>Implement cutting-edge computer vision solutions with OpenCV and deep learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/iamsmsr/TutorConnect-Personalized-online-tutoring-and-course-delivery-system.git" class="project-link" target = "_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>TutorConnect</h3>
+                        <p>Personalized online tutoring and course delivery system with AI-driven evaluation</p>
+                        <div class="project-tags">
+                            <span>MERN</span>
+                            <span>AI</span>
+                            <span>Full Stack</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://colab.research.google.com/drive/1Bp2pdUyPFpYPId4CmyNJDs1UCibxR6Uo?usp=sharing" class="project-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Bank Marketing Analysis</h3>
+                        <p>Predictive ML model to optimize target marketing and enhance campaign efficiency</p>
+                        <div class="project-tags">
+                            <span>ML</span>
+                            <span>Python</span>
+                            <span>Data Science</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        
+                    </div>
+                    <div class="project-info">
+                        <h3>Robotics Projects</h3>
+                        <p>Multiple robotics initiatives as Secretary of BRAC Robotics Club</p>
+                        <div class="project-tags">
+                            <span>Robotics</span>
+                            <span>Leadership</span>
+                            <span>Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & Education</h2>
+            <div class="experience-grid">
+                <div class="experience-column">
+                    <h3 class="column-title">Work Experience</h3>
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Content Reviewer, QAC Virtual Team</h4>
+                            <span class="date">Sep 2025 - Present</span>
+                        </div>
+                        <p class="company">10 Minute School, Dhaka</p>
+                        <ul>
+                            <li>Conducted thorough quality assessments for educational content</li>
+                            <li>Collaborated with cross-functional teams for curriculum alignment</li>
+                            <li>Developed review processes for continuous improvement</li>
+                        </ul>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Secretary, Finance & Marketing</h4>
+                            <span class="date">Jun 2022 - Present</span>
+                        </div>
+                        <p class="company">BRAC Robotics Club, Dhaka</p>
+                        <ul>
+                            <li>Managed sponsorships and financial aspects of the club</li>
+                            <li>Organized tech events and project showcases</li>
+                            <li>Led volunteer coordination and team management</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-column">
+                    <h3 class="column-title">Education</h3>
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Bachelor of Science in CSE</h4>
+                            <span class="date">Jan 2022 - Oct 2025</span>
+                        </div>
+                        <p class="company">BRAC University, Dhaka</p>
+                        <p><strong>CGPA: 3.82</strong></p>
+                        <ul>
+                            <li>Dean's List and VC's List Recognition for 6 semesters</li>
+                            <li>1st Runners Up - Databaze Wizard Segment</li>
+                        </ul>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Higher Secondary Certificate</h4>
+                            <span class="date">Jul 2018 - Sep 2020</span>
+                        </div>
+                        <p class="company">Govt' Hazi Muhammad Mohsin College, Chattagram</p>
+                        <p><strong>GPA: 5.00</strong></p>
+                    </div>
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Secondary School Certificate</h4>
+                            <span class="date">Jan 2016 - April 2018</span>
+                        </div>
+                        <p class="company">Chattagram Collegiate School, Chattagram</p>
+                        <p><strong>GPA: 5.00</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <i class="fas fa-award"></i>
+                    <h3>VC's List and Dean's List Honor</h3>
+                    <p>Graduated with highest distinction for outstanding academic performance</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>1st Runners Up</h3>
+                    <p>Databaze Wizard Segment at Intrahactive 1.0, BRAC University</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-medal"></i>
+                    <h3>Duke of Edinburgh Award</h3>
+                    <p>International Award - Bronze Level</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Perfect GPA</h3>
+                    <p>Achieved 5.00 GPA in both HSC and SSC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always interested in hearing about new projects and opportunities. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:rayhanshayonto@gmail.com">rayhanshayonto@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+8801309029431">+880 1309029431</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Dhaka, Bangladesh</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/shayonto-rayhan-71a153287" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/ShayontoRayhan" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/shayonto2001?igsh=MXRrb3FxNXJ5ZjQyeg==" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/17tpULYQLr/" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Shayonto Rayhan</h3>
+                    <p>MERN Stack Web Developer & CSE Graduate</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Me</h3>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/shayonto-rayhan-71a153287" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/ShayontoRayhan" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/shayonto2001?igsh=MXRrb3FxNXJ5ZjQyeg==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/17tpULYQLr/" target="_blank"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Shayonto Rayhan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
